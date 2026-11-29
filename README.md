@@ -5,12 +5,10 @@ Independent Security Researcher, previously worked at [TECHFUND Inc](https://tec
 ## Strong Areas
 
 ```
-  Staking                    ████████▓░  4.5/5
-  AMMs (DLMM/CLMM/etc.)      ████████▓░  4.5/5
-  Uniswap Integrations       ████████░░  4/5
-  Lending & Borrowing        ████████░░  4/5
-  Prediction Markets         ████████░░  4/5
-  Bridges & Cross-Chain      ████████░░  4/5
+  Liquidity Managers & AMMs (DLMM / CLMM)   6 engagements   VF.AT ×2, Umbrea ×2, Arrakis, VII Finance
+  Staking                                   5 engagements   Tensora ×2, RAAC, staking vaults ×2
+  Cross-Chain Intents                       3 engagements   LI.FI ×3
+  Solana (Rust)                             4 engagements   VF.AT ×2, LI.FI-2, LI.FI-3
 ```
 
 ## Audits
